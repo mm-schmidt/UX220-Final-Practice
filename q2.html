@@ -1,1 +1,42 @@
-<!-- rewrite this document with the required content -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tim Berners-Lee and the World Wide Web</title>
+    <script>
+        class CopyrightYear extends HTMLElement {
+            connectedCallback() {
+                this.textContent = new Date().getFullYear();
+            }
+        }
+
+        customElements.define("x-copyright-year", CopyrightYear);
+    </script>
+</head>
+<body>
+    <main>
+        <h1>Tim Berners-Lee and the World Wide Web</h1>
+        <p>
+            Tim Berners-Lee invented the World Wide Web. Learn more about
+            <a href="https://en.wikipedia.org/wiki/Tim_Berners-Lee">
+                <img src="readmeimages/TimBernersLee.png" alt="Tim Berners-Lee">
+            </a>
+            on Wikipedia.
+        </p>
+
+        <h2>Three parts of the Web</h2>
+        <dl>
+            <dt>HTML (HyperText Markup Language)</dt>
+            <dd>The language used to structure and link information on web pages.</dd>
+            <dt>HTTP (HyperText Transfer Protocol)</dt>
+            <dd>The protocol browsers and web servers use to exchange web resources.</dd>
+            <dt>URL (Uniform Resource Locator)</dt>
+            <dd>The address used to locate a resource on the Web.</dd>
+        </dl>
+    </main>
+    <footer>
+        <p>Copyright &copy; <x-copyright-year></x-copyright-year></p>
+    </footer>
+</body>
+</html>
